@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brinegate Cartographer — a tide-drowned maze</title>
+<meta name="description" content="Chart eight flooded salt-catacomb mazes before the Brine Tide takes them: three keys, three gates, patrolling wardens, a map that fills as you walk, and every run timed and counted.">
+<style>
+  html, body { margin: 0; padding: 0; background: #04141c; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; font-family: Georgia, 'Times New Roman', serif; }
+  #stage { position: relative; line-height: 0; }
+  canvas#game { display: block; width: min(100vw, calc(100vh * 16 / 9)); height: auto; aspect-ratio: 16 / 9;
+    box-shadow: 0 18px 70px rgba(0,0,0,.65), 0 0 0 1px #1d4356; background: #06202e; cursor: crosshair; }
+  #fallback { color: #cfe8ef; line-height: 1.5; max-width: 640px; padding: 24px; display: none; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="The Brinegate Cartographer maze game"></canvas>
+  <div id="fallback">The Brinegate Cartographer needs JavaScript and a canvas. Walk with WASD or the arrow keys,
+  click a corridor to pathfind there, and reach the marked EXIT gate with all three keys before the Brine Tide floods the chart.</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
